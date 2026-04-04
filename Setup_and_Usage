@@ -1,0 +1,14 @@
+Setup & Usage
+1. Clone the repository
+git clone https://github.com/your-username/duplicate-file-finder.git
+cd duplicate-file-finder
+2. Add files to test
+
+Place some files inside the test_folder/ directory.
+You can create duplicates manually for testing.
+
+3. Run the script
+python finder.py
+📌 Example Output
+Duplicate found: file2.txt == file1.txt
+Duplicate found: image_copy.jpg == image.jpg
