@@ -1,0 +1,21 @@
+Future Improvements:
+
+-🗑️ Delete duplicate files option
+-📂 Move duplicates to a separate folder
+-⚡ Optimize hashing for large files (chunk reading)
+-🖥️ GUI interface (Tkinter or Web)
+- Detailed report (number of duplicates, space saved)
+-🎯 Learning Outcomes
+-File handling in Python
+-Using hashlib for hashing
+-Working with dictionaries for fast lookup
+-Building real-world automation tools
+
+
+
+Learning Outcomes:
+
+-File handling in Python
+-Using hashlib for hashing
+-Working with dictionaries for fast lookup
+-Building real-world automation tools
